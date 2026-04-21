@@ -1,0 +1,30 @@
+# Environment
+.env
+.env.local
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Test Reports
+reports/
+screenshots/
+videos/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Locks
+*.lock
